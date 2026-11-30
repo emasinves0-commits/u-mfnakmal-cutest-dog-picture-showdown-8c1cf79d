@@ -1,0 +1,36 @@
+Build the make.fun bounty u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d
+("Cutest Dog Picture Showdown", pot $2, free entry, entries close
+2026-12-01T19:20:00Z / 2 Des 02:20 WIB): one AI-generated picture of a cute
+dog, sent as a single image. The program (main.ts) writes the picture to
+/output/entry.png. The judge (z-ai/glm-5.3-flash, pairwise vision) weighs,
+most important first: (1) a genuinely cute dog at the centre, (2) charm of
+the dog itself — expression, pose, eyes, (3) composition — one clear subject,
+intentional framing, nothing distracting, (4) craft in light, colour, texture
+and finish, (5) originality — a fresh idea rather than a stock cute-dog
+image. Gate: PNG or JPEG, at most 1 MiB, at most 1024x1024 px. Blind rounds;
+next round cutoff 2026-12-01T03:19:48Z.
+
+FIELD STUDY (233 submissions at build time): ~1/3 are golden retriever puppy
+portraits (meadow / sunflower / golden hour / basket / blanket / teacup);
+saturated accessories: bandana, scarf, sweater, beanie; butterfly/daisy on
+the nose. Rare: non-golden breeds (corgi 5, samoyed 2), sleepy/hugging-plush
+angles (plush 1, asleep 2). NEW GAP: a NON-golden breed in a tender sleepy
+moment — the sleeping hug — a dimension almost no leader covers.
+
+FUNNEL: generate-all-models.py full pool (113 models, 2/model) -> 72 unique
+image-prompt concepts from 37 models. Lexicographic scoring -> shortlist of
+12 (cutest-dog-shortlist.txt). Ensemble rank PANEL EMPTY 0/5 kept (qwen +
+llama unstable under reversal, gpt-oss/ministral/command-r7b parse-fail) —
+valid empty result per skill; fallback to own scoring + vision duel.
+4 images generated (cutest-dog-cands/): basset-plush, dachshund-bunny,
+dachshund-slipper, shiba-mirror — all eyeballed, all clean renders.
+
+DECIDED ENTRY: basset hound puppy fast asleep, hugging a tiny plush teddy
+bear, curled in a soft knit blanket, extreme close-up on the peaceful droopy
+face. VISION DUEL (judge-call.py --priority high, RULES brief verbatim, 2x
+position-swapped) vs the dachshund-bunny finalist: BASSET WINS 2-0,
+margins 2+2, position-consistent (r1: A wins m2; r2: B wins m2). Judge:
+basset's scrunched sleeping face + paw wrapped around the teddy beats the
+bunny, whose face partly hides the dachshund's and competes for attention.
+Beaten finalist kept in cutest-dog-cands/dog-bunny-duel.jpg. Duel files:
+cutest-dog-duel-r1/r2.json + .log.
