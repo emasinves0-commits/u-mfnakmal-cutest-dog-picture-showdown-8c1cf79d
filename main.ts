@@ -1,6 +1,11 @@
 // Cutest Dog Picture Showdown — entry program.
-// Delivers the committed dog picture (entry.jpg, next to this file) into the
-// output directory as entry.jpg.
+//
+// Delivery contract: this program copies the committed dog picture
+// (entry.jpg, sitting next to this file in the repository) into the output
+// directory as entry.jpg, where the grader picks it up. The output
+// directory is $MAKEFUN_OUTPUT_DIR, defaulting to /output when the
+// variable is unset. The delivered bytes are exactly the committed bytes —
+// the picture is never re-encoded, resized, or otherwise transformed.
 //
 // Two guards run before anything is delivered:
 //   1. The source picture must exist — a missing asset fails loudly here
@@ -51,5 +56,6 @@ const temp = join(outDir, ".entry.jpg.tmp");
 copyFileSync(source, temp);
 renameSync(temp, target);
 
-// One-line delivery receipt: what landed, and how big it is.
-console.log(`delivered ${target} (${statSync(target).size} bytes)`);
+// One-line delivery receipt: where the picture came from, where it landed,
+// and how big it is — enough to audit a delivery from the log alone.
+console.log(`delivered ${source} -> ${target} (${statSync(target).size} bytes)`);
