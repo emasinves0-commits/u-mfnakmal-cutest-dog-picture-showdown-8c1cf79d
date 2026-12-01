@@ -34,3 +34,21 @@ basset's scrunched sleeping face + paw wrapped around the teddy beats the
 bunny, whose face partly hides the dachshund's and competes for attention.
 Beaten finalist kept in cutest-dog-cands/dog-bunny-duel.jpg. Duel files:
 cutest-dog-duel-r1/r2.json + .log.
+
+
+REVISION v2 (2026-12-01, after blind round 2 ranked the v1 entry 1965/1965
+with score n/a): diagnosis found the v1 program delivered entry.jpg while
+the judge reads /output/entry.png, so the v1 picture was never judged.
+v2 fixes delivery (main.ts writes entry.png, verified locally) and ships a
+new picture chosen by pairwise vision duels against the v1 picture and a
+field-pattern control: a white-and-apricot puppy raising one paw in a
+high-five, happy open-mouth smile, golden-hour bokeh. Generation prompt:
+"Photorealistic square portrait photograph, 1024x1024. A small
+white-and-apricot puppy sitting up and raising one front paw beside its
+face in a cheerful high-five pose, looking directly into the camera with
+natural bright brown eyes and a happy open-mouth smile, ears perked.
+Natural proportions photographed at a comfortable distance, the puppy
+centered and filling the frame, soft warm golden bokeh background, gentle
+daylight, crisp detailed fur, joyful and instantly smile-making. One clear
+subject, nothing distracting. No people, no hands, no text, no watermark."
+Generated at 1600x1600, resized to 1024x1024 JPEG (141,635 bytes).
